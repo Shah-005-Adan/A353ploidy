@@ -1,0 +1,80 @@
+{
+  "name": "A353ploidy logistic model",
+  "version": "1.0.0",
+  "features": [
+    "allele_div_noparalog",
+    "locus_het_noparalog",
+    "par_rate",
+    "log_depth",
+    "genes_recovered"
+  ],
+  "feature_definitions": {
+    "allele_div_noparalog": "mean % heterozygous sites per gene (sites with depth >= 10), paralogue-flagged genes removed",
+    "locus_het_noparalog": "% of recovered genes with >= 1 heterozygous site, paralogue-flagged genes removed",
+    "par_rate": "fraction of recovered genes with a HybPiper paralogue warning",
+    "log_depth": "natural log of the mean per-gene read depth",
+    "genes_recovered": "number of genes with a recovered sequence"
+  },
+  "scaler_mean": [
+    1.906576923076923,
+    76.17887692307691,
+    0.06454095225221435,
+    3.8330748218890016,
+    253.98461538461538
+  ],
+  "scaler_scale": [
+    1.2779885462071585,
+    23.81513960327156,
+    0.09434587582027745,
+    0.6647346763561626,
+    76.99540292125185
+  ],
+  "coef": [
+    0.8173027976118261,
+    0.8374359745143255,
+    0.15747174720443965,
+    -0.14271905629746942,
+    -0.4756381135178134
+  ],
+  "intercept": -0.044826587185787026,
+  "thresholds": {
+    "diploid_max": 0.2,
+    "polyploid_min": 0.8
+  },
+  "training": {
+    "n": 65,
+    "n_polyploid": 33,
+    "n_families": 30,
+    "source": "NCBI PRJNA1158968 (Patagonian flora)",
+    "label": "polyploid = CCDB 2n / generic base number >= 3",
+    "sklearn": "LogisticRegression(C=0.5, class_weight='balanced'), StandardScaler",
+    "feature_ranges": {
+      "allele_div_noparalog": [
+        0.2793,
+        4.9143
+      ],
+      "locus_het_noparalog": [
+        17.957,
+        100.0
+      ],
+      "par_rate": [
+        0.0,
+        0.5118343195266272
+      ],
+      "log_depth": [
+        2.5952547069568657,
+        5.149237143533884
+      ],
+      "genes_recovered": [
+        100.0,
+        342.0
+      ]
+    }
+  },
+  "performance": {
+    "family_held_out_cv_auc": 0.85,
+    "paftol_independent_auc": 0.92,
+    "paftol_n": 47,
+    "paftol_accuracy": 0.89
+  }
+}

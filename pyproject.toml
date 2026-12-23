@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "a353ploidy"
+version = "1.0.0"
+description = "Screen Angiosperms353 target-capture samples for polyploidy from HybPiper output"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Muzammil Shah", email = "muzammil.shah@eum.edu.pk"}]
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["Angiosperms353", "target capture", "HybPiper", "polyploidy", "ploidy prediction", "heterozygosity"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.scripts]
+a353ploidy = "a353ploidy.cli:main"
+
+[tool.setuptools]
+packages = ["a353ploidy"]
+
+[tool.setuptools.package-data]
+a353ploidy = ["model.json"]

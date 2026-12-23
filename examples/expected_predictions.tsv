@@ -1,0 +1,7 @@
+run	species	ploidy_level	expected_p_polyploid
+ERR7618283	Astragalus pelecinus	2	0.0293643398443317
+ERR17388264	Gossypium aridum	2	0.0698279300165488
+ERR5101694	Eucalyptus cloeziana	2	0.235539615604031
+ERR5033561	Campanula rotundifolia	4	0.7538123134013968
+ERR5033578	Nicotiana benthamiana	4	0.7718355081165829
+ERR7620924	Arundo donax	9	0.9842979145986964

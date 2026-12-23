@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "A353ploidy: screening Angiosperms353 target-capture samples for polyploidy"
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+authors:
+  - family-names: Shah
+    given-names: Muzammil
+    orcid: "https://orcid.org/0000-0001-8093-0256"
+    affiliation: "Department of Biological & Environmental Sciences, Emerson University Multan, Pakistan"
+keywords: [Angiosperms353, target capture, HybPiper, polyploidy, ploidy prediction]
