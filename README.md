@@ -96,7 +96,7 @@ If you use A353ploidy, please cite:
 
 > Shah, M. (2026). Universal target-capture data recover a transferable polyploidy signal across angiosperms but reveal no genomic signature of plant invasion. *Annals of Botany* (submitted).
 
-and the software archive: Shah, M. (2026). A353ploidy v1.0.0. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+and the software archive: Shah, M. (2026). A353ploidy v1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25567769
 
 Please also cite HybPiper (Johnson et al. 2016; Jackson et al. 2023), HybPhaser (Nauheimer et al. 2021), BWA, SAMtools/BCFtools and the Angiosperms353 probe set (Johnson et al. 2019).
 
