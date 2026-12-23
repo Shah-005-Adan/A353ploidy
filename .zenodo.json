@@ -1,0 +1,10 @@
+{
+  "title": "A353ploidy: screening Angiosperms353 target-capture samples for polyploidy",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "creators": [{"name": "Shah, Muzammil", "orcid": "0000-0001-8093-0256",
+                "affiliation": "Emerson University Multan"}],
+  "description": "Command-line tool that computes HybPhaser-style heterozygosity and paralogue features from HybPiper output and predicts the probability that an Angiosperms353 sample is polyploid. Trained on 65 Patagonian angiosperms; independent PAFTOL validation AUC 0.92 (47 species, 18 families).",
+  "keywords": ["Angiosperms353", "target capture", "HybPiper", "polyploidy", "ploidy prediction", "heterozygosity"]
+}

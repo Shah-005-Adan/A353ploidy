@@ -1,0 +1,6 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+*_a353ploidy_work/
+tests/_cli_out.tsv
